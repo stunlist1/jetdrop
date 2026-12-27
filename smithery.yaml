@@ -1,0 +1,9 @@
+name: jetdrop
+displayName: JetDrop — Empty-Leg Matchmaking Exchange
+description: Indicative empty-leg corridor estimates and buyer-to-broker match requests for AI travel agents, via Streamable HTTP MCP and x402.
+runtime: remote
+url: https://jetdrop.stunlist.com/mcp
+homepage: https://jetdrop.stunlist.com
+categories:
+  - travel
+  - aviation

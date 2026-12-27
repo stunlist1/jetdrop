@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "JetDrop",
+  "description": "Empty-leg private jet matchmaking exchange with indicative corridor estimates, via Streamable HTTP MCP and x402.",
+  "homepage": "https://jetdrop.stunlist.com",
+  "endpoint": "https://jetdrop.stunlist.com/mcp",
+  "maintainers": ["stunlist1"]
+}

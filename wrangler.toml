@@ -1,0 +1,24 @@
+name = "jetdrop"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+account_id = "b3be1d06a90c23797c46bf528c310f39"
+
+routes = [
+  { pattern = "jetdrop.stunlist.com", custom_domain = true }
+]
+
+[[kv_namespaces]]
+binding = "JETDROP_KV"
+id = "c6dae620c5f44af6a35c08ba85def85a"
+
+[vars]
+SITE_URL = "https://jetdrop.stunlist.com"
+SOLANA_PAY_TO = "3B9w9iQrCn4LrmdmPqCttjms6DB1psZRPmA1aJre8SZS"
+SOLANA_USDC_MINT = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+X402_PRICE_MICRO_USDC = "5000"
+FREE_DAILY_LIMIT = "5"
+STRIPE_PRIORITY_URL = "https://buy.stripe.com/00w00i99F5vvh1s3gc0Fi0e"
+STRIPE_PRIORITY_LINK_ID = "plink_1Ur7alAY0hYpsxtgV2fXebvV"
+STRIPE_PARTNER_URL = "https://buy.stripe.com/bJe6oGetZ8HH26ydUQ0Fi0f"
+STRIPE_PARTNER_LINK_ID = "plink_1Ur7anAY0hYpsxtg2Yu9yVRA"
