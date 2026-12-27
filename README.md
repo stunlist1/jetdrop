@@ -1,5 +1,7 @@
 # JetDrop — Empty-Leg Private Jet Matchmaking Exchange
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stunlist1-jetdrop-355ce7d9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stunlist1-jetdrop-355ce7d9)
+
 **Live app & API:** [https://jetdrop.stunlist.com](https://jetdrop.stunlist.com)  
 **MCP endpoint (Streamable HTTP):** `https://jetdrop.stunlist.com/mcp`  
 **OpenAPI 3.1:** [openapi.json](https://jetdrop.stunlist.com/openapi.json) · **A2A agent card:** [agent.json](https://jetdrop.stunlist.com/.well-known/agent.json) · **x402:** [.well-known/x402](https://jetdrop.stunlist.com/.well-known/x402) · **LLM guide:** [llms.txt](https://jetdrop.stunlist.com/llms.txt)
